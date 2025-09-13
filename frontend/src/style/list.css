@@ -1,0 +1,73 @@
+.task-list{
+    display:grid;
+    gap: 10px;
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+    grid-template-columns:50px 50px 1fr 1fr 100px;
+    /* text-align: center; */
+    border: 1px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.list-header{
+    font-weight: bold;
+    padding: 10px;
+    border:1px solid rgb(225, 222, 222);
+    background-color:aliceblue;
+}
+
+.list-item{   
+
+    padding: 10px;
+    border: 1px solid rgb(195, 225, 235);
+    background-color: aliceblue;
+
+}
+
+.delete-item{
+
+    /* width: 100%; */
+    padding: 6px;
+    background-color: rgb(220, 28, 28);
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.delete-item:hover{
+    background-color: rgb(156, 13, 13);  
+}
+
+.update-item{
+    
+    padding: 6px;
+    background-color: rgb(11, 97, 68);
+    border-radius: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 3px;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: aliceblue;
+    border: none;
+    
+
+}
+
+.update-item:hover{
+
+    background-color: rgb(12, 110, 3);
+}
+
+.delete-multiple{
+    width: 8%;
+    margin-left: 30px;
+}
